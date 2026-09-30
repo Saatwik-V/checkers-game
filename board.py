@@ -17,3 +17,13 @@ def initial_board():
 def move_piece(board, start, end):
     board[end[0]][end[1]] = board[start[0]][start[1]]
     board[start[0]][start[1]] = "."
+
+
+def remove_captured_piece(board, start, end):
+    """Calculates the capture's midpoint and removes the jumped piece from the board."""
+    mr = (start[0] + end[0]) // 2
+    mc = (start[1] + end[1]) // 2
+    captured = board[mr][mc]
+    board[mr][mc] = "."
+    return captured
+
