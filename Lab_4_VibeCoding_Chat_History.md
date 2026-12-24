@@ -1,6 +1,6 @@
 # Lab 4 — VibeCoding Session & Complete Chat History: Terminal Checkers
 
-**GitHub Repository:** [https://github.com/Saatwik-V/21_checkers.git](https://github.com/Saatwik-V/21_checkers.git)  
+**GitHub Repository:** [https://github.com/Saatwik-V/checkers-game.git](https://github.com/Saatwik-V/checkers-game.git)  
 **Project:** Scenario 21 — Checkers Game (Python 3, Standard Library)  
 **Deliverable:** Complete LLM / Chat History Transcript for Lab 4 Submission  
 
@@ -825,11 +825,11 @@ This runs in ~4 seconds and gives you a clear visual recording proving **Task 2*
 
 > **User:**
 >
-> https://github.com/Saatwik-V/21_checkers.git this is the project repo, What I want you to is below,
+> https://github.com/Saatwik-V/checkers-game.git this is the project repo, What I want you to is below,
 > 
 > Export our entire conversation related to Lab 4 VibeCoding into a single, well-structured Markdown file named Lab_4_VibeCoding_Chat_History.md, suitable for submission.
 > Include the complete chat context, including all my prompts, your responses, code snippets, task descriptions, debugging discussions, implementation guidance, testing steps and final verification. Preserve the chronological order of the conversation without omitting important details.
-> Include the GitHub repository link prominently: [https://github.com/Saatwik-V/21_checkers.git](https://github.com/Saatwik-V/21_checkers.git)
+> Include the GitHub repository link prominently: [https://github.com/Saatwik-V/checkers-game.git](https://github.com/Saatwik-V/checkers-game.git)
 > Organize the document with a title, project overview, task-wise sections (Tasks 1–4), code changes, testing and bug fixes, final verification, and video recording instructions wherever discussed. Clearly distinguish between proposed changes and changes actually completed.
 > Keep the conversation authentic and human-readable, retaining the original technical explanations and relevant code. Do not fabricate messages, implementation results or test outcomes. Ensure the entire relevant conversation is included in this one Markdown file, ready to be submitted as the Lab 4 chat history deliverable.
 > 
